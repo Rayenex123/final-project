@@ -1,0 +1,25 @@
+# Fichiers système
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Fichiers temporaires et verrous Office
+*~
+*.tmp
+~$*
+
+# Environnement et déploiement
+.env*
+.vercel/
+
+# Fichiers auxiliaires LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Éditeur
+.vscode/
