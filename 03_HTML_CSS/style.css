@@ -1,0 +1,172 @@
+/* Styles du site TIC */
+
+/* Réglages généraux */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F4F6F9;
+    color: #222222;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Conteneur principal */
+.container {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* En-tÃªte */
+.site-header {
+    background-color: #0B2559;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 30px 0 26px;
+    border-bottom: 3px solid #1B365D;
+}
+
+.site-header .logo {
+    max-height: 85px;
+    width: auto;
+    display: block;
+    margin: 0 auto 16px;
+}
+
+.encadre {
+    list-style: none;
+    padding: 16px 20px;
+    margin: 0 auto;
+    max-width: 640px;
+    text-align: left;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid #B08D57;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.encadre li {
+    padding: 4px 0;
+}
+
+/* Sommaire */
+.sommaire {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #DDE3EC;
+    padding: 12px 0;
+}
+
+.nav-liste {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+.nav-liste a {
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1px solid #1B365D;
+    border-radius: 4px;
+    color: #1B365D;
+    text-decoration: none;
+    font-size: 0.9rem;
+    background-color: #FFFFFF;
+}
+
+.nav-liste a:hover,
+.nav-liste a:focus {
+    background-color: #1B365D;
+    color: #FFFFFF;
+}
+
+/* Sections principales */
+main {
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+.carte {
+    background-color: #FFFFFF;
+    border-radius: 6px;
+    padding: 24px 28px;
+    margin-bottom: 24px;
+}
+
+.carte h2 {
+    margin-top: 0;
+    color: #b84a1e;
+    font-size: 1.5rem;
+    padding-bottom: 8px;
+}
+
+.carte h3 {
+    color: #c2612a;
+    font-size: 1.15rem;
+    margin-top: 26px;
+}
+
+.carte p {
+    margin: 12px 0;
+}
+
+.carte ul {
+    margin: 12px 0;
+    padding-left: 22px;
+}
+
+.carte li {
+    margin-bottom: 6px;
+}
+
+/* Tableaux */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+th,
+td {
+    border: 1px solid #e5e7eb;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* Code */
+pre {
+    background-color: #F1F5F9;
+    border-left: 4px solid #1B365D;
+    border-radius: 4px;
+    padding: 14px 16px;
+    overflow-x: auto;
+    margin: 14px 0;
+}
+
+a {
+    color: #1B365D;
+}
+
+/* Pied de page */
+.site-footer {
+    background-color: #1B365D;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 10px;
+}
+
+.site-footer p {
+    margin: 6px 0;
+    font-size: 0.95rem;
+}
+
+.site-footer a {
+    color: #E7C98F;
+}

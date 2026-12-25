@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet Final TIC — USTHB | Technologies de l’Information et de la Communication</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- En-tête -->
+    <header class="site-header">
+        <div class="container">
+            <img class="logo" src="images/logo-usthb.png" alt="Logo de l’Université des Sciences et de la Technologie Houari Boumediene (USTHB)">
+
+            <p class="institution">
+                République Algérienne Démocratique et Populaire — Ministère de l’Enseignement Supérieur
+                et de la Recherche Scientifique — Université des Sciences et de la Technologie
+                Houari Boumediene (USTHB) — Faculté d’Informatique — Département d’Informatique
+            </p>
+
+            <p class="formation">
+                Licence 1 Informatique (Formation à distance) · Spécialité : SIGL · Section : A
+            </p>
+            <p class="module">
+                Module : Technologies de l’Information et de la Communication (TIC)
+            </p>
+
+            <h1>Technologies de l’Information et de la Communication (TIC)</h1>
+            <p class="sous-titre">
+                Analyse approfondie des écosystèmes collaboratifs, outils bureautiques,
+                gestion de versions et publication scientifique
+            </p>
+
+            <!-- Encadré d’informations du projet -->
+            <ul class="encadre">
+                <li><strong>Membres du groupe :</strong> BOUKERCHI Rayene, BELAID Younes, LABDI Abderrahim</li>
+                <li><strong>Enseignant :</strong> Dr. BOUCHEKIR Redouane</li>
+                <li><strong>Type de livrable :</strong> Version Web (HTML5 / CSS3)</li>
+                <li><strong>Date de soumission :</strong> 30 décembre 2026</li>
+                <li><strong>Année universitaire :</strong> 2026 – 2027</li>
+                <li>
+                    <strong>Dépôt GitHub :</strong>
+                    <a href="https://github.com/Rayenex123/final-project" target="_blank" rel="noopener noreferrer">
+                        github.com/Rayenex123/final-project
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Sommaire -->
+    <nav class="sommaire">
+        <div class="container nav-liste">
+            <a href="#introduction">1. Introduction</a>
+            <a href="#fondamentaux">2. Fondamentaux</a>
+            <a href="#bureautique">3. Bureautique</a>
+            <a href="#git-github">4. Git &amp; GitHub</a>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <!-- 1. Introduction -->
+        <section id="introduction" class="carte">
+            <h2>1. Introduction générale</h2>
+
+            <p>
+                Les Technologies de l’Information et de la Communication (TIC) regroupent l’ensemble des
+                outils matériels (PC, téléphone, clé USB, imprimante, etc.), des logiciels (Word, Excel,
+                navigateur Web, LaTeX, éditeur de code) et des réseaux (Wi-Fi, Internet, serveurs, services
+                de stockage en ligne) qui permettent de créer, traiter, stocker et partager l’information
+                numérique (UNESCO, 2023). À l’université, surtout en première année d’informatique, elles
+                ne servent pas uniquement à saisir un texte : elles aident à travailler en groupe, à
+                organiser correctement ses fichiers, à vérifier ses calculs et à présenter un rapport clair
+                et structuré.
+            </p>
+
+            <p>
+                Ces outils ont beaucoup évolué en quelques décennies. On est passé de l’ordinateur de
+                bureau isolé dans les années 1980 à l’arrivée du Web et du courrier électronique dans les
+                années 1990, puis au travail collaboratif en ligne avec le cloud dans les années 2000 et
+                2010. Aujourd’hui, les étudiants utilisent à la fois des logiciels installés sur leur
+                ordinateur et des plateformes accessibles depuis un navigateur, comme Google Workspace,
+                Overleaf ou GitHub.
+            </p>
+
+            <p>
+                Dans ce rapport, nous présentons les principaux outils TIC utilisés dans le cadre de notre
+                projet final de Licence 1. Nous abordons d’abord les bases d’un système TIC et le cycle de
+                vie de l’information, puis les suites bureautiques Microsoft Office et Google Workspace.
+                Ensuite, nous expliquons le travail collaboratif avec Git et GitHub, la rédaction
+                scientifique avec LaTeX/Overleaf ainsi que la publication Web avec HTML5 et CSS3. Enfin,
+                nous terminons par les règles de sécurité, les avantages et les limites des TIC, puis une
+                conclusion générale.
+            </p>
+        </section>
+
+        <!-- 2. Fondamentaux -->
+        <section id="fondamentaux" class="carte">
+            <h2>2. Fondamentaux des TIC et cycle de vie de l’information</h2>
+
+            <h3>2.1 Architecture en quatre couches d’un système TIC</h3>
+            <p>
+                Un système TIC fonctionne grâce à quatre couches complémentaires qui travaillent ensemble.
+                Bien les distinguer permet de repérer plus rapidement l’origine d’un problème lors d’un
+                projet (panne matérielle, erreur dans un logiciel, coupure réseau ou mauvais format de
+                fichier) :
+            </p>
+            <ul>
+                <li>
+                    <strong>Matériel (Hardware)</strong> : ordinateurs personnels, serveurs, routeurs,
+                    supports de stockage (disque dur, SSD, clé USB) et périphériques d’affichage ou
+                    d’impression.
+                </li>
+                <li>
+                    <strong>Logiciels (Software)</strong> : systèmes d’exploitation, suites bureautiques,
+                    navigateurs Web, éditeurs de code et outils de gestion de versions comme Git.
+                </li>
+                <li>
+                    <strong>Réseaux et cloud</strong> : connexions fibre optique ou Wi-Fi, protocoles de
+                    communication (HTTP/HTTPS) et plateformes d’hébergement à distance (Google Drive,
+                    OneDrive, GitHub, Overleaf).
+                </li>
+                <li>
+                    <strong>Données et usages</strong> : documents structurés, feuilles de calcul, tableaux
+                    croisés dynamiques, pages Web et fichiers rassemblés dans des dépôts collaboratifs.
+                </li>
+            </ul>
+
+            <h3>2.2 Cycle de vie de l’information et enjeux pratiques</h3>
+            <p>
+                Dans un travail universitaire comme notre projet de groupe, une information passe par cinq
+                grandes étapes : de sa collecte jusqu’à son archivage final. Le Tableau 1 résume les outils
+                couramment employés à chaque étape ainsi que les principaux risques à éviter.
+            </p>
+
+            <p class="legende-tableau">Tableau 1 : Cycle de vie de l’information et risques courants</p>
+            <div class="table-wrap">
+                <table class="tableau-cles">
+                    <thead>
+                        <tr>
+                            <th scope="col">Étape du cycle</th>
+                            <th scope="col">Outils typiques</th>
+                            <th scope="col">Objectif principal</th>
+                            <th scope="col">Risque courant</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Collecte</td>
+                            <td>Google Forms, fichiers CSV, documentation Web</td>
+                            <td>Récupérer des données fiables et organisées</td>
+                            <td>Données incomplètes ou mal saisies</td>
+                        </tr>
+                        <tr>
+                            <td>Traitement</td>
+                            <td>Excel, Google Sheets, éditeurs de code</td>
+                            <td>Calculer, trier, comparer et mettre en forme</td>
+                            <td>Erreurs de formules ou écrasement des données</td>
+                        </tr>
+                        <tr>
+                            <td>Stockage</td>
+                            <td>Disque local, Google Drive, OneDrive, Git</td>
+                            <td>Conserver les fichiers et garder l’historique</td>
+                            <td>Doublons (final_v2) ou perte de fichiers</td>
+                        </tr>
+                        <tr>
+                            <td>Diffusion</td>
+                            <td>PDF, pages HTML/CSS, dépôt GitHub</td>
+                            <td>Partager un livrable clair et lisible</td>
+                            <td>Liens privés ou mise en page décalée</td>
+                        </tr>
+                        <tr>
+                            <td>Archivage</td>
+                            <td>Dépôt public, sauvegardes externes</td>
+                            <td>Assurer la trace durable du projet</td>
+                            <td>Absence de copie de secours</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>2.3 Travail en local et services dans le cloud</h3>
+            <p>
+                Une distinction importante dans les TIC modernes concerne l’endroit où fonctionnent les
+                outils et où sont enregistrés les fichiers :
+            </p>
+            <ul>
+                <li>
+                    <strong>Applications locales</strong> : elles sont installées directement sur
+                    l’ordinateur (par exemple Microsoft Word ou Excel en version bureau, et Git). Elles
+                    fonctionnent sans connexion Internet et offrent un très bon contrôle sur les fichiers.
+                </li>
+                <li>
+                    <strong>Services dans le cloud (en ligne)</strong> : ils s’utilisent depuis un
+                    navigateur Web, sans installation lourde (Google Docs, Sheets, Overleaf, GitHub). Les
+                    fichiers sont stockés sur des serveurs distants, ce qui facilite le partage par lien et
+                    la modification à plusieurs en même temps.
+                </li>
+            </ul>
+            <p>
+                Dans notre projet, nous avons combiné les deux approches afin de profiter des avantages de
+                chacune : les logiciels locaux pour les travaux qui demandent une mise en page précise ou
+                des calculs avancés, et le cloud pour la collaboration et le partage final. La Figure 2
+                illustre l’enchaînement des étapes du cycle de vie de l’information tout au long du projet.
+            </p>
+
+        </section>
+
+        <!-- 3. Bureautique -->
+        <section id="bureautique" class="carte">
+            <h2>3. Suites bureautiques : Microsoft Office et Google Workspace</h2>
+
+            <p>
+                Les suites bureautiques rassemblent les outils de base utilisés chaque jour à
+                l’université pour rédiger des rapports, traiter des tableaux de données et préparer des
+                présentations. Deux environnements dominent aujourd’hui : Microsoft Office (aussi proposé
+                en ligne sous le nom Microsoft 365) et Google Workspace (Microsoft Support, s. d. ;
+                Google Workspace, s. d.).
+            </p>
+
+            <h3>3.1 Outils Microsoft Office (Word, Excel, PowerPoint)</h3>
+            <p>
+                Très présent dans le milieu universitaire et professionnel, Microsoft Office est apprécié
+                pour la précision de sa mise en page et son fonctionnement complet hors connexion :
+            </p>
+            <ul class="liste-outils">
+                <li>
+                    <strong>Microsoft Word :</strong> traitement de texte adapté aux rapports longs. Il
+                    gère les styles hiérarchiques (Titre 1, Titre 2), les sauts de page et de section, les
+                    en-têtes/pieds de page, les numéros de page ainsi que la table des matières automatique.
+                </li>
+                <li>
+                    <strong>Microsoft Excel :</strong> tableur complet pour organiser et analyser des
+                    données chiffrées grâce aux formules, aux graphiques et aux tableaux croisés dynamiques
+                    (TCD).
+                </li>
+                <li>
+                    <strong>Microsoft PowerPoint :</strong> outil de présentation visuelle permettant de
+                    structurer un exposé en diapositives claires avec des schémas, des tableaux et des
+                    transitions simples.
+                </li>
+            </ul>
+
+            <h3>3.2 Services Google Workspace (Docs, Sheets, Slides, Drive)</h3>
+            <p>
+                Google Workspace fonctionne directement dans le navigateur Web. Son principal atout est la
+                collaboration en temps réel : plusieurs membres du groupe peuvent modifier le même
+                document en même temps et laisser des commentaires sans s’envoyer de pièces jointes :
+            </p>
+            <ul class="liste-outils">
+                <li>
+                    <strong>Google Docs :</strong> équivalent en ligne de Word ; pratique pour rédiger un
+                    brouillon à plusieurs, suivre l’historique des modifications et commenter des passages
+                    précis.
+                </li>
+                <li>
+                    <strong>Google Sheets :</strong> tableur collaboratif adapté au suivi partagé (listes,
+                    calculs courants, tableaux simples), même s’il reste moins poussé qu’Excel pour les
+                    très gros volumes de données.
+                </li>
+                <li>
+                    <strong>Google Slides :</strong> même rôle que PowerPoint : préparer une présentation de
+                    groupe en ligne avec des thèmes communs.
+                </li>
+                <li>
+                    <strong>Google Drive :</strong> remplace l’échange de fichiers par clé USB ou mail, tout
+                    en permettant de garder un seul dossier en ligne avec historique et droits d’accès.
+                </li>
+            </ul>
+
+            <h3>3.3 Comparaison Microsoft Office vs Google Workspace</h3>
+            <p>
+                Pour mieux choisir l’outil adapté à chaque tâche du projet, le Tableau 2 compare les deux
+                suites selon six critères simples et pratiques.
+            </p>
+
+            <p class="legende-tableau">Tableau 2 : Comparaison entre Microsoft Office et Google Workspace</p>
+            <div class="table-wrap">
+                <table class="tableau-cles">
+                    <thead>
+                        <tr>
+                            <th scope="col">Critère</th>
+                            <th scope="col">Microsoft Office (Bureau / 365)</th>
+                            <th scope="col">Google Workspace (Cloud)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Coédition en temps réel</td>
+                            <td>Disponible via Microsoft 365 / OneDrive.</td>
+                            <td>Très fluide directement dans le navigateur.</td>
+                        </tr>
+                        <tr>
+                            <td>Mise en page avancée</td>
+                            <td>Excellente (contrôle fin des sections, styles, marges et tables des matières).</td>
+                            <td>Bonne pour un usage courant, parfois limitée sur les rapports longs.</td>
+                        </tr>
+                        <tr>
+                            <td>Analyse de données (tableur)</td>
+                            <td>Très complète (formules avancées, TCD, graphiques détaillés).</td>
+                            <td>Solide et suffisante pour les calculs courants en groupe.</td>
+                        </tr>
+                        <tr>
+                            <td>Travail hors connexion</td>
+                            <td>Natif sur le PC sans dépendance au réseau.</td>
+                            <td>Possible, mais nécessite une activation préalable.</td>
+                        </tr>
+                        <tr>
+                            <td>Partage et soumission</td>
+                            <td>Par fichier (.docx, .xlsx, .pptx) ou via OneDrive.</td>
+                            <td>Par lien Web avec gestion rapide des permissions.</td>
+                        </tr>
+                        <tr>
+                            <td>Utilisation conseillée</td>
+                            <td>Rapport final soigné, calculs Excel complexes, soutenance.</td>
+                            <td>Brouillons partagés, collecte (Forms), suivi rapide d’équipe.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>3.4 Synthèse : les quatre piliers numériques du projet</h3>
+            <p>
+                En prenant du recul, l’ensemble des outils utilisés durant ce module s’organise autour de
+                quatre piliers complémentaires présentés dans le Tableau 3.
+            </p>
+
+            <p class="legende-tableau">Tableau 3 : Les quatre piliers numériques du projet TIC</p>
+            <div class="table-wrap">
+                <table class="tableau-cles">
+                    <thead>
+                        <tr>
+                            <th scope="col">Pilier TIC</th>
+                            <th scope="col">Fonction principale</th>
+                            <th scope="col">Exemples d’outils</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Productivité (documents et données)</td>
+                            <td>Rédiger des rapports structurés, effectuer des calculs et préparer des diapositives.</td>
+                            <td>Word, Excel, PowerPoint, Google Docs, Sheets, LaTeX / Overleaf</td>
+                        </tr>
+                        <tr>
+                            <td>Stockage et synchronisation</td>
+                            <td>Héberger les fichiers du projet, sauvegarder et garder un accès sur plusieurs appareils.</td>
+                            <td>Google Drive, Microsoft OneDrive</td>
+                        </tr>
+                        <tr>
+                            <td>Communication et coordination</td>
+                            <td>Échanger des messages, organiser des réunions à distance et collecter des réponses.</td>
+                            <td>Gmail, Google Meet, Google Forms, Microsoft Teams, Outlook</td>
+                        </tr>
+                        <tr>
+                            <td>Gestion de versions et publication</td>
+                            <td>Suivre l’historique des modifications, collaborer sans conflit et publier le projet.</td>
+                            <td>Git, GitHub, HTML5 / CSS3</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 4. Git et GitHub -->
+        <section id="git-github" class="carte">
+            <h2>4. Gestion de versions et travail collaboratif : Git et GitHub</h2>
+
+            <p>
+                Lorsque plusieurs personnes modifient un projet en même temps, l’envoi de fichiers par
+                messagerie devient vite ingérable et provoque des pertes de modifications. Pour résoudre
+                ce problème, les informaticiens utilisent un système de gestion de versions : Git associé
+                à GitHub (Chacon &amp; Straub, 2014 ; GitHub Docs, s. d.).
+            </p>
+
+            <h3>4.1 Différence entre Git et GitHub et notions de base</h3>
+            <p>Même si les deux noms sont souvent cités ensemble, ils n’ont pas le même rôle :</p>
+            <ul>
+                <li>
+                    <strong>Git (logiciel local)</strong> : installé sur l’ordinateur de chaque étudiant, il
+                    enregistre l’historique des modifications des fichiers, permet de créer des versions
+                    datées et de revenir en arrière en cas d’erreur.
+                </li>
+                <li>
+                    <strong>GitHub (plateforme en ligne)</strong> : site Web qui héberge les dépôts Git,
+                    centralise les fichiers du groupe, affiche la présentation du projet (README.md) et
+                    montre qui a effectué chaque envoi.
+                </li>
+            </ul>
+            <p>Pour utiliser Git correctement en groupe, quatre notions de base sont indispensables :</p>
+            <ul>
+                <li>
+                    <strong>Dépôt (Repository)</strong> : dossier du projet suivi par Git. Il contient tous
+                    les fichiers ainsi qu’un dossier caché .git qui garde la mémoire de l’historique.
+                </li>
+                <li>
+                    <strong>Commit (Validation)</strong> : sauvegarde datée d’un ensemble de modifications
+                    dans le dépôt local, accompagnée d’un message court expliquant ce qui a été changé.
+                </li>
+                <li>
+                    <strong>Branche (Branch)</strong> : ligne de travail séparée (par exemple une branche
+                    principale « main » pour la version propre du projet et une branche secondaire pour
+                    préparer une partie sans casser le reste).
+                </li>
+                <li>
+                    <strong>Fusion (Merge) et Pull Request (PR)</strong> : actions qui permettent
+                    d’intégrer le travail d’une branche secondaire dans la branche principale après
+                    vérification par les autres membres du groupe.
+                </li>
+            </ul>
+
+            <h3>4.2 Commandes Git essentielles</h3>
+            <p>Le Tableau 4 regroupe les commandes Git les plus utilisées dans notre projet.</p>
+
+            <p class="legende-tableau">Tableau 4 : Commandes Git essentielles pour le travail en groupe</p>
+            <div class="table-wrap">
+                <table class="tableau-cles">
+                    <thead>
+                        <tr>
+                            <th scope="col">Commande</th>
+                            <th scope="col">Rôle principal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>git config --global user.name "Nom"</code></td>
+                            <td>Définir son nom d’auteur pour identifier ses commits.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git config --global user.email "mail"</code></td>
+                            <td>Définir son adresse e-mail associée au compte GitHub.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git clone &lt;URL&gt;</code></td>
+                            <td>Télécharger une première copie complète du dépôt GitHub sur son PC.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git status</code></td>
+                            <td>Afficher les fichiers modifiés, nouveaux ou prêts à être enregistrés.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git add &lt;fichier&gt;</code> (ou <code>git add .</code>)</td>
+                            <td>Placer les fichiers choisis dans la zone de préparation.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git commit -m "Message clair"</code></td>
+                            <td>Enregistrer une nouvelle version locale avec une explication.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git push origin main</code></td>
+                            <td>Envoyer ses commits locaux vers le dépôt distant sur GitHub.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git pull</code></td>
+                            <td>Récupérer les dernières modifications envoyées par les camarades.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git branch</code> / <code>git checkout -b &lt;nom&gt;</code></td>
+                            <td>Lister les branches ou créer une nouvelle branche de travail.</td>
+                        </tr>
+                        <tr>
+                            <td><code>git merge &lt;branche&gt;</code></td>
+                            <td>Fusionner une branche dans la branche active.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="titre-exemple">Exemple de séquence de commandes dans le terminal :</p>
+            <pre><code><span class="commentaire"># 1. Cloner le dépôt du groupe et entrer dans le dossier</span>
+git clone https://github.com/Rayenex123/final-project.git
+cd final-project
+
+<span class="commentaire"># 2. Vérifier l’état, préparer les fichiers et valider un commit</span>
+git status
+git add .
+git commit -m "Ajout du rapport Word et du tableau Excel"
+
+<span class="commentaire"># 3. Envoyer le travail sur GitHub</span>
+git push origin main</code></pre>
+
+            <h3>4.3 Flux de travail collaboratif avec Git et GitHub</h3>
+            <p>
+                La Figure 3 illustre les échanges (push et pull) entre le dépôt central sur GitHub
+                et les ordinateurs locaux du propriétaire du dépôt et d’un collaborateur.
+            </p>
+
+            <p>
+                Pour éviter les conflits lorsque deux membres modifient le même fichier, il est conseillé
+                de toujours exécuter « git pull » avant de commencer à travailler ou juste avant un
+                « git push ». Si un conflit apparaît malgré tout sur un fichier texte, Git signale les
+                lignes concernées : il suffit alors de relire les deux versions, de garder le bon contenu,
+                puis de refaire un commit.
+            </p>
+
+            <h3>4.4 Organisation recommandée d’un dépôt de projet</h3>
+            <p>
+                Un dépôt GitHub bien rangé facilite la lecture par les membres du groupe et la correction
+                par l’enseignant. Pour notre projet (accessible à l’adresse
+                github.com/Rayenex123/final-project), nous retenons les éléments essentiels suivants :
+            </p>
+            <ul>
+                <li>
+                    <strong>Fichier README.md</strong> : rédigé en Markdown, il sert de page d’accueil au
+                    dépôt. Il indique le titre du projet, le module, les noms des membres du groupe, le
+                    contenu de chaque dossier et le lien vers le projet Overleaf.
+                </li>
+                <li>
+                    <strong>Fichier .gitignore</strong> : il liste les fichiers temporaires à ne pas envoyer
+                    sur GitHub (fichiers cache, brouillons automatiques ou fichiers de compilation LaTeX
+                    comme .aux et .log).
+                </li>
+                <li>
+                    <strong>Visibilité Public</strong> : pour un rendu universitaire évalué par lien, le
+                    dépôt doit être configuré en « Public » afin que l’enseignant puisse consulter
+                    directement les livrables sans demande d’accès.
+                </li>
+                <li>
+                    <strong>Classement par dossiers</strong> : chaque type de livrable dispose d’un dossier
+                    dédié (rapport Word, classeur Excel, fichiers LaTeX ou lien Overleaf, et dossier Web
+                    HTML/CSS).
+                </li>
+            </ul>
+            <p>Exemple simple d’organisation des fichiers du dépôt :</p>
+            <pre><code>final-project/
+├── README.md                    # Présentation du projet et des membres
+├── .gitignore                   # Fichiers temporaires ignorés par Git
+├── 01_Word/                     # Rapport final au format .docx
+├── 02_LaTeX/                    # Sources / PDF du rapport LaTeX
+├── 03_HTML_CSS/                 # Page HTML5 et feuille de style CSS3
+└── 04_Excel/                    # Classeur Excel (questions 1 à 4)</code></pre>
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>
+                USTHB — Faculté d’Informatique · Bab Ezzouar, Alger — Décembre 2026 ·
+                Année universitaire 2026 – 2027
+            </p>
+            <p>
+                <a href="https://github.com/Rayenex123/final-project" target="_blank" rel="noopener noreferrer">
+                    Dépôt GitHub du projet
+                </a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
