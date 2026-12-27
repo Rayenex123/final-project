@@ -1,6 +1,9 @@
 /* Styles du site TIC */
 
 /* Réglages généraux */
+html {
+    scroll-behavior: smooth;
+}
 
 * {
     box-sizing: border-box;
@@ -100,6 +103,9 @@ body {
     background-color: #FFFFFF;
     border-bottom: 1px solid #DDE3EC;
     padding: 12px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 .nav-liste {
@@ -182,6 +188,25 @@ main {
     margin-top: 2px;
 }
 
+.liste-puce {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.liste-puce li {
+    padding-left: 1.2em;
+    position: relative;
+    margin-bottom: 8px;
+}
+
+.liste-puce li::before {
+    content: "•";
+    color: #B08D57;
+    position: absolute;
+    left: 0;
+}
+
 /* Images et figures */
 figure {
     margin: 20px 0;
@@ -198,6 +223,16 @@ figure img {
 }
 
 /* Tableaux */
+.legende-tableau {
+    font-weight: bold !important;
+    color: #b84a1e !important;
+    margin-bottom: 8px !important;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    margin-bottom: 16px;
+}
 
 table {
     width: 100%;
@@ -213,7 +248,55 @@ td {
     vertical-align: top;
 }
 
+thead th {
+    background-color: #c2612a;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+thead th.avantages {
+    background-color: #2e6f40;
+}
+
+thead th.inconvenients {
+    background-color: #9b2c2c;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+/* Tableaux clés */
+.tableau-cles th,
+.tableau-cles td {
+    border: 1px solid #efc8a8;
+}
+
+.tableau-cles tbody tr:nth-child(even) {
+    background-color: #fdf2e9;
+}
+
+.tableau-cles td:first-child {
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.tableau-cles td code {
+    color: #000000;
+    background: transparent;
+    border: none;
+    padding: 0;
+    border-radius: 0;
+    font-weight: 700;
+}
+
 /* Code */
+.titre-exemple {
+    color: #c2612a;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
 pre {
     background-color: #F1F5F9;
     border-left: 4px solid #1B365D;
@@ -221,6 +304,39 @@ pre {
     padding: 14px 16px;
     overflow-x: auto;
     margin: 14px 0;
+}
+
+pre code {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.9rem;
+    color: #1e293b;
+}
+
+.commentaire {
+    color: #1f6f43;
+}
+
+p code,
+td code {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.9rem;
+    background-color: #F1F5F9;
+    padding: 1px 5px;
+    border-radius: 3px;
+    color: #1B365D;
+}
+
+/* Références */
+.references {
+    padding-left: 22px;
+}
+
+.references li {
+    margin-bottom: 10px;
+}
+
+.references a {
+    word-break: break-all;
 }
 
 a {
