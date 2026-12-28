@@ -26,7 +26,6 @@ body {
 
 /* En-tête */
 .site-header {
-    position: relative;
     background-color: #0B2559;
     color: #FFFFFF;
     text-align: center;
@@ -145,6 +144,7 @@ main {
     box-shadow: 0 1px 3px rgba(27, 54, 93, 0.08);
     padding: 24px 28px;
     margin-bottom: 24px;
+    scroll-margin-top: 165px;
 }
 
 .carte h2 {
@@ -222,11 +222,24 @@ figure img {
     background-color: #FFFFFF;
 }
 
+figure img.figure-git {
+    max-width: 480px;
+    width: 100%;
+}
+
+figcaption {
+    text-align: center;
+    font-style: italic;
+    font-size: 0.9rem;
+    color: #5f6c7b;
+    margin-top: 8px;
+}
+
 /* Tableaux */
-.legende-tableau {
-    font-weight: bold !important;
-    color: #b84a1e !important;
-    margin-bottom: 8px !important;
+.carte .legende-tableau {
+    font-weight: bold;
+    color: #b84a1e;
+    margin-bottom: 8px;
 }
 
 .table-wrap {
@@ -359,4 +372,50 @@ a {
 
 .site-footer a {
     color: #E7C98F;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 14px;
+    }
+
+    .sommaire {
+        position: static;
+    }
+
+    .site-header h1 {
+        font-size: 1.4rem;
+    }
+
+    .sous-titre {
+        font-size: 0.95rem;
+    }
+
+    .carte {
+        padding: 18px 16px;
+    }
+
+    .carte h2 {
+        font-size: 1.25rem;
+    }
+
+    .nav-liste {
+        justify-content: flex-start;
+    }
+
+    .encadre {
+        padding: 12px 14px;
+    }
+}
+
+/* Impression */
+@media print {
+    body {
+        background-color: #FFFFFF;
+    }
+
+    .sommaire {
+        display: none;
+    }
 }
