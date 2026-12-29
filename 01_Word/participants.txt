@@ -1,0 +1,8 @@
+Projet Final TIC — USTHB (2026-2027)
+Module : Technologies de l'Information et de la Communication (TIC)
+Enseignant : Dr. Bouchekir Redouane
+
+Note concernant le rapport Word (01_Word/Rapport_Final_TIC_L1_2026_2027.docx) :
+Ce rapport a été déposé depuis mon compte GitHub, mais je tiens à préciser
+que mes collègues Abderrahim Labdi et Younes Belaid ont également participé
+à sa rédaction.
