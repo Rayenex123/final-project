@@ -29,7 +29,7 @@ Le lien du projet Overleaf sera renseigné dans `02_LaTeX/lien_overleaf.txt`.
 
 ## Page web en ligne (Vercel)
 
-Le site du projet est déployé sur Vercel : https://projet-ticusthb.vercel.app
+Le site du projet est déployé sur Vercel : https://projet-tic-usthb.vercel.app
 
 ## Guide Git pour le groupe
 
