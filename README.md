@@ -1,6 +1,6 @@
 # Projet Final TIC — USTHB
 
-Projet de groupe du module **Technologies de l'Information et de la Communication (TIC)** — Licence 1 Informatique (Formation à distance), spécialité **SIGL**, section **A**, année universitaire **2026 – 2027**.
+Projet de groupe du module **Technologies de l'Information et de la Communication (TIC)** — Faculté d'Informatique de l'USTHB (Université des Sciences et de la Technologie Houari Boumediene), Licence 1 Informatique (formation à distance), spécialité **SIGL**, section **A**, année universitaire **2026 – 2027**.
 
 - **Enseignant :** Dr. Bouchekir Redouane
 - **Date limite de soumission :** 30 décembre 2026 (avant 20h00)
@@ -11,25 +11,46 @@ Projet de groupe du module **Technologies de l'Information et de la Communicatio
 - Abderrahim Labdi
 - Younes Belaid
 
+## Liens directs
+
+- **Dépôt GitHub :** https://github.com/Rayenex123/final-project
+- **Site Web (Vercel) :** https://projet-tic-usthb.vercel.app
+- **Projet LaTeX (Overleaf) :** [02_Latex/lien_overleaf.txt](02_Latex/lien_overleaf.txt)
+
 ## Organisation du dépôt
 
 ```text
 final-project/
 ├── README.md
 ├── .gitignore
-├── 01_Word/       # Rapport final au format .docx
-├── 02_LaTeX/      # Sources / PDF du rapport LaTeX et lien_overleaf.txt (en cours)
-├── 03_HTML_CSS/   # Page HTML5, feuille de style CSS3 et images/
-└── 04_Excel/      # Classeur Excel (questions 1 à 4) (en cours)
+├── 01_Word/
+│   ├── Rapport_Final_TIC_L1_2026_2027.docx
+│   └── participants.txt
+├── 02_Latex/
+│   └── lien_overleaf.txt
+├── 03_HTML_CSS/
+│   ├── index.html
+│   ├── style.css
+│   └── images/                 # 12 ressources graphiques (PNG)
+└── Projet Final Exercice 5 EXCEL (1).xlsx
 ```
 
-## Rapport LaTeX (Overleaf)
+## Livrables
 
-Le lien du projet Overleaf sera renseigné dans `02_LaTeX/lien_overleaf.txt`.
+| Exercice / Livrable | Emplacement | Statut |
+| --- | --- | --- |
+| Rapport final (Word) | [01_Word/Rapport_Final_TIC_L1_2026_2027.docx](01_Word/Rapport_Final_TIC_L1_2026_2027.docx) | Terminé |
+| Note de participation collégiale | [01_Word/participants.txt](01_Word/participants.txt) | Terminé |
+| Rapport LaTeX (Overleaf) | [02_Latex/lien_overleaf.txt](02_Latex/lien_overleaf.txt) | Terminé |
+| Site Web HTML5 / CSS3 | [03_HTML_CSS/index.html](03_HTML_CSS/index.html) | Terminé |
+| Classeur Excel (exercice 5) | [Projet Final Exercice 5 EXCEL (1).xlsx](Projet%20Final%20Exercice%205%20EXCEL%20%281%29.xlsx) | Terminé |
 
-## Page web en ligne (Vercel)
+## Consulter les livrables
 
-Le site du projet est déployé sur Vercel : https://projet-tic-usthb.vercel.app
+- **Site Web :** ouvrez https://projet-tic-usthb.vercel.app, ou le fichier [03_HTML_CSS/index.html](03_HTML_CSS/index.html) dans un navigateur.
+- **Projet LaTeX :** ouvrez le lien Overleaf indiqué dans [02_Latex/lien_overleaf.txt](02_Latex/lien_overleaf.txt).
+- **Rapport Word :** téléchargez [01_Word/Rapport_Final_TIC_L1_2026_2027.docx](01_Word/Rapport_Final_TIC_L1_2026_2027.docx).
+- **Classeur Excel :** téléchargez [Projet Final Exercice 5 EXCEL (1).xlsx](Projet%20Final%20Exercice%205%20EXCEL%20%281%29.xlsx).
 
 ## Guide Git pour le groupe
 
