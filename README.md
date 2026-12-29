@@ -19,13 +19,17 @@ final-project/
 ├── .gitignore
 ├── 01_Word/       # Rapport final au format .docx
 ├── 02_LaTeX/      # Sources / PDF du rapport LaTeX et lien_overleaf.txt (en cours)
-├── 03_HTML_CSS/   # Page HTML5, feuille de style CSS3 et images/ (en cours)
+├── 03_HTML_CSS/   # Page HTML5, feuille de style CSS3 et images/
 └── 04_Excel/      # Classeur Excel (questions 1 à 4) (en cours)
 ```
 
 ## Rapport LaTeX (Overleaf)
 
 Le lien du projet Overleaf sera renseigné dans `02_LaTeX/lien_overleaf.txt`.
+
+## Page web en ligne (Vercel)
+
+Le site du projet est déployé sur Vercel : https://projet-ticusthb.vercel.app
 
 ## Guide Git pour le groupe
 
